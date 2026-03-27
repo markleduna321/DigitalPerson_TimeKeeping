@@ -1,0 +1,28 @@
+2026-03-27T05:46:50.2908554Z	emp=26032102	userId=7	templateLen=314	savedId=6
+2026-03-27T06:12:14.5874426Z AddEnrolled id=1 name=26032102 totalFmds=1
+2026-03-27T06:12:14.5959360Z Probing Fmd type: DPUruNet.Fmd
+2026-03-27T06:12:14.5965305Z Found property 'Bytes', len=440
+2026-03-27T06:12:14.6030744Z	emp=26032102	userId=7	templateLen=440	savedId=7
+2026-03-27T06:30:31.4161048Z AddEnrolled id=1 name=26031701 totalFmds=1
+2026-03-27T06:30:31.4566812Z	emp=26031701	userId=5	templateLen=700	savedId=8
+2026-03-27T06:38:43.5603832Z AddEnrolled id=2 name=EMP-002 totalFmds=2
+2026-03-27T06:38:43.5793205Z	emp=EMP-002	userId=2	templateLen=700	savedId=9
+2026-03-27T07:04:09.8426060Z AddEnrolled id=3 name=EMP-00004 totalFmds=3
+2026-03-27T07:04:09.8613799Z	emp=EMP-00004	userId=4	templateLen=700	savedId=10
+2026-03-27T10:21:26.4018779Z DumpFidStructure start
+Fid Type: DPUruNet.Fid
+  Format: DPUruNet.Constants+Formats+Fid
+  CbeffId: System.Int32
+  Resolution: System.Int32
+  AquisitionLevel: System.Int32
+  Bpp: System.Int32
+  CaptureDeviceId: System.Int32
+  Compression: System.Int32
+  FingerCount: System.Int32
+  ImageResolution: System.Int32
+  ScaleUnits: System.Int32
+  ScanResolution: System.Int32
+  Views: System.Collections.Generic.List`1[[DPUruNet.Fid+Fiv, DPUruNet, Version=1.0.0.1, Culture=neutral, PublicKeyToken=7f32ef930fec5e5f]]
+  Bytes: Array[139994] of System.Byte
+  Version: System.String
+2026-03-27T10:21:26.4038755Z DumpFidStructure end

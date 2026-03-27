@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="AdminForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="LoginForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="SyncForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UareUSampleCSharp\Capabilities.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UareUSampleCSharp\Capture.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UareUSampleCSharp\Enrollment.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UareUSampleCSharp\EnrollmentControl.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UareUSampleCSharp\Form_Main.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UareUSampleCSharp\Identification.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UareUSampleCSharp\IdentificationControl.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UareUSampleCSharp\IdentifyUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UareUSampleCSharp\ReaderSelection.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UareUSampleCSharp\Stream.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UareUSampleCSharp\Verification.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>

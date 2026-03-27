@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "tavSAvLjTU8=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Mark Harvey Leduna\\source\\repos\\BiometricApp\\BiometricApp\\BiometricApp.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Mark Harvey Leduna\\.nuget\\packages\\microsoft.data.sqlite\\8.0.0\\microsoft.data.sqlite.8.0.0.nupkg.sha512",
+    "C:\\Users\\Mark Harvey Leduna\\.nuget\\packages\\microsoft.data.sqlite.core\\8.0.0\\microsoft.data.sqlite.core.8.0.0.nupkg.sha512",
+    "C:\\Users\\Mark Harvey Leduna\\.nuget\\packages\\sqlitepclraw.bundle_e_sqlite3\\2.1.6\\sqlitepclraw.bundle_e_sqlite3.2.1.6.nupkg.sha512",
+    "C:\\Users\\Mark Harvey Leduna\\.nuget\\packages\\sqlitepclraw.core\\2.1.6\\sqlitepclraw.core.2.1.6.nupkg.sha512",
+    "C:\\Users\\Mark Harvey Leduna\\.nuget\\packages\\sqlitepclraw.lib.e_sqlite3\\2.1.6\\sqlitepclraw.lib.e_sqlite3.2.1.6.nupkg.sha512",
+    "C:\\Users\\Mark Harvey Leduna\\.nuget\\packages\\sqlitepclraw.provider.e_sqlite3\\2.1.6\\sqlitepclraw.provider.e_sqlite3.2.1.6.nupkg.sha512"
+  ],
+  "logs": []
+}
